@@ -92,7 +92,29 @@ summary {
 }
 ul, ol { padding-left: 1.4em; }
 li { margin: 2px 0; }
+.details-content {
+    margin: 0.5em 0 1.5em 1em;
+    padding: 10px 16px;
+    background: #FFFFFF;
+    border-left: 3px solid #7C3AED;
+    border-radius: 0 8px 8px 0;
+}
 """
+
+import re
+
+
+def expand_details(html: str) -> str:
+    """Remplace les balises <details>/<summary> (non interactives en PDF)
+    par un bloc toujours visible avec titre."""
+    html = re.sub(
+        r"<details>\s*<summary>(.*?)</summary>",
+        r'<h3>\1</h3><div class="details-content">',
+        html,
+        flags=re.DOTALL,
+    )
+    html = html.replace("</details>", "</div>")
+    return html
 
 
 def find_markdown_files():
@@ -109,6 +131,7 @@ def find_markdown_files():
 def generate_pdf(md_path: Path) -> Path:
     text = md_path.read_text(encoding="utf-8")
     html_body = markdown.markdown(text, extensions=["tables", "fenced_code"])
+    html_body = expand_details(html_body)
     html_doc = f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body>{html_body}</body></html>"
     pdf_path = md_path.with_suffix(".pdf")
     HTML(string=html_doc, base_url=str(ROOT)).write_pdf(str(pdf_path))

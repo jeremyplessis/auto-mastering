@@ -12,6 +12,7 @@ du détail complet des modifications.
 - Renommage du script `maximize_volume.py` en `masterize.py` (point d'entrée CLI `masterize`).
 - Rendu `masterize.py` exécutable (shebang) pour un appel direct via le PATH.
 - Ajout du script `scripts/generate_pdfs.py` générant un PDF stylisé (charte graphique) pour chaque fichier .md hors `AGENTS.md`.
+- Correction du rendu PDF : les blocs `<details>` du CHANGELOG sont désormais toujours dépliés (lisibles en PDF).
 
 <details>
 <summary>Détail des modifications</summary>
@@ -31,6 +32,9 @@ du détail complet des modifications.
   fichier `.md` du projet (sauf `AGENTS.md`) en appliquant la charte graphique
   (weasyprint + CSS inspiré de `docs/charte-graphique.md`). PDF générés :
   `CHANGELOG.pdf` et `docs/charte-graphique.pdf`.
+- Correction du rendu PDF : les balises `<details>`/`<summary>` sont remplacées par
+  un titre + bloc toujours visible (les PDF n'étant pas interactifs), pour que le
+  détail des changements soit lisible ligne par ligne.
 
 </details>
 
