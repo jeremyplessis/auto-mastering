@@ -12,7 +12,7 @@ du détail complet des modifications.
 - Renommage du script `maximize_volume.py` en `masterize.py` (point d'entrée CLI `masterize`).
 - Rendu `masterize.py` exécutable (shebang) pour un appel direct via le PATH.
 - Ajout du script `scripts/generate_pdfs.py` générant un PDF stylisé (charte graphique) pour chaque fichier .md hors `AGENTS.md`.
-- Correction du rendu PDF : les blocs `<details>` du CHANGELOG sont désormais toujours dépliés (lisibles en PDF).
+- Correction du rendu PDF : les blocs `<details>` du CHANGELOG sont désormais toujours dépliés (lisibles en PDF), avec leur contenu markdown correctement converti en listes et paragraphes.
 
 <details>
 <summary>Détail des modifications</summary>
