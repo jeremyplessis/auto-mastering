@@ -1,0 +1,17 @@
+[project]
+name = "auto-mastering"
+version = "0.1.0"
+description = "Script de maximisation du volume de fichiers son WAV (via sox)"
+readme = "AGENTS.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+maximize-volume = "maximize_volume:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+include = ["maximize_volume.py"]
