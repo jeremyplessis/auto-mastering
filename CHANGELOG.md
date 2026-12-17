@@ -11,6 +11,7 @@ du détail complet des modifications.
 - Création de la charte graphique du projet (palette, typo, éléments home studio) pour les futurs fichiers HTML.
 - Renommage du script `maximize_volume.py` en `masterize.py` (point d'entrée CLI `masterize`).
 - Rendu `masterize.py` exécutable (shebang) pour un appel direct via le PATH.
+- Ajout du script `scripts/generate_pdfs.py` générant un PDF stylisé (charte graphique) pour chaque fichier .md hors `AGENTS.md`.
 
 <details>
 <summary>Détail des modifications</summary>
@@ -26,6 +27,10 @@ du détail complet des modifications.
   exemples d'usage dans la docstring.
 - Bit exécutable ajouté sur `masterize.py` (shebang `#!/usr/bin/env python3`) pour
   permettre un appel direct via un lien symbolique dans le PATH (`~/.local/bin/masterize`).
+- Création de `scripts/generate_pdfs.py` : génère automatiquement un PDF pour chaque
+  fichier `.md` du projet (sauf `AGENTS.md`) en appliquant la charte graphique
+  (weasyprint + CSS inspiré de `docs/charte-graphique.md`). PDF générés :
+  `CHANGELOG.pdf` et `docs/charte-graphique.pdf`.
 
 </details>
 
