@@ -4,7 +4,7 @@ automatique à un niveau RMS cible (loudness), avec blanc de 2 s en début et
 fondu de 3 s en fin de fichier.
 
 Usage :
-    python3 maximize_volume.py <fichier.wav>
+    python3 masterize.py <fichier.wav>
 
 Le script mesure les statistiques du fichier avec `sox ... -n stats`, calcule
 automatiquement le gain à appliquer pour amener le niveau RMS à la cible
@@ -13,7 +13,7 @@ même dossier que l'entrée, avec le suffixe `-master`, ainsi qu'une copie
 MP3 (VBR qualité max).
 
 Exemple :
-    python3 maximize_volume.py 10_session.wav
+    python3 masterize.py 10_session.wav
     -> produit 10_session-master.wav et 10_session-master.mp3
 """
 

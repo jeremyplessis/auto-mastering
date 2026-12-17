@@ -5,6 +5,39 @@ Chaque entrée est datée du jour des modifications et regroupe la liste non dé
 des changements (quelques points d'une vingtaine de mots maximum), suivie, en repli,
 du détail complet des modifications.
 
+## 2026-12-17 — version publiée `20261217T1936`
+
+- Suppression du fichier `mastering.sh` obsolète, remplacé par `maximize_volume.py`.
+- Création de la charte graphique du projet (palette, typo, éléments home studio) pour les futurs fichiers HTML.
+- Renommage du script `maximize_volume.py` en `masterize.py` (point d'entrée CLI `masterize`).
+- Rendu `masterize.py` exécutable (shebang) pour un appel direct via le PATH.
+- Ajout du script `scripts/generate_pdfs.py` générant un PDF stylisé (charte graphique) pour chaque fichier .md hors `AGENTS.md`.
+- Correction du rendu PDF : les blocs `<details>` du CHANGELOG sont désormais toujours dépliés (lisibles en PDF), avec leur contenu markdown correctement converti en listes et paragraphes.
+
+<details>
+<summary>Détail des modifications</summary>
+
+- Suppression du fichier `mastering.sh` (2 lignes), remplacé par le script Python
+  `maximize_volume.py` qui offre les mêmes fonctionnalités et plus.
+- Création de `docs/charte-graphique.md` : charte graphique lumineuse et moderne inspirée
+  du home studio (palette blanc cassé / orange corail / violet, typographie sans-serif,
+  éléments graphiques vu-mètre, fader, onde sonore, LED), destinée à guider la génération
+  de fichiers HTML du projet.
+- Renommage de `maximize_volume.py` en `masterize.py` via `git mv`, mise à jour du
+  point d'entrée CLI dans `pyproject.toml` (`masterize = "masterize:cli"`) et des
+  exemples d'usage dans la docstring.
+- Bit exécutable ajouté sur `masterize.py` (shebang `#!/usr/bin/env python3`) pour
+  permettre un appel direct via un lien symbolique dans le PATH (`~/.local/bin/masterize`).
+- Création de `scripts/generate_pdfs.py` : génère automatiquement un PDF pour chaque
+  fichier `.md` du projet (sauf `AGENTS.md`) en appliquant la charte graphique
+  (weasyprint + CSS inspiré de `docs/charte-graphique.md`). PDF générés :
+  `CHANGELOG.pdf` et `docs/charte-graphique.pdf`.
+- Correction du rendu PDF : les balises `<details>`/`<summary>` sont remplacées par
+  un titre + bloc toujours visible (les PDF n'étant pas interactifs), pour que le
+  détail des changements soit lisible ligne par ligne.
+
+</details>
+
 ## 2026-12-17 — version publiée `20261217T1312`
 
 - Mise en place de la structure du projet et de la documentation initiale (AGENTS.md, CHANGELOG.md).
