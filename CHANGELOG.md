@@ -9,6 +9,7 @@ du détail complet des modifications.
 
 - Suppression du fichier `mastering.sh` obsolète, remplacé par `maximize_volume.py`.
 - Création de la charte graphique du projet (palette, typo, éléments home studio) pour les futurs fichiers HTML.
+- Renommage du script `maximize_volume.py` en `masterize.py` (point d'entrée CLI `masterize`).
 
 <details>
 <summary>Détail des modifications</summary>
@@ -19,6 +20,9 @@ du détail complet des modifications.
   du home studio (palette blanc cassé / orange corail / violet, typographie sans-serif,
   éléments graphiques vu-mètre, fader, onde sonore, LED), destinée à guider la génération
   de fichiers HTML du projet.
+- Renommage de `maximize_volume.py` en `masterize.py` via `git mv`, mise à jour du
+  point d'entrée CLI dans `pyproject.toml` (`masterize = "masterize:cli"`) et des
+  exemples d'usage dans la docstring.
 
 </details>
 
