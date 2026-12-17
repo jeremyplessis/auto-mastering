@@ -5,6 +5,18 @@ Chaque entrée est datée du jour des modifications et regroupe la liste non dé
 des changements (quelques points d'une vingtaine de mots maximum), suivie, en repli,
 du détail complet des modifications.
 
+## A venir
+
+- Suppression du fichier `mastering.sh` obsolète, remplacé par `maximize_volume.py`.
+
+<details>
+<summary>Détail des modifications</summary>
+
+- Suppression du fichier `mastering.sh` (2 lignes), remplacé par le script Python
+  `maximize_volume.py` qui offre les mêmes fonctionnalités et plus.
+
+</details>
+
 ## 2026-12-17 — version publiée `20261217T1312`
 
 - Mise en place de la structure du projet et de la documentation initiale (AGENTS.md, CHANGELOG.md).
