@@ -8,12 +8,17 @@ du détail complet des modifications.
 ## A venir
 
 - Suppression du fichier `mastering.sh` obsolète, remplacé par `maximize_volume.py`.
+- Création de la charte graphique du projet (palette, typo, éléments home studio) pour les futurs fichiers HTML.
 
 <details>
 <summary>Détail des modifications</summary>
 
 - Suppression du fichier `mastering.sh` (2 lignes), remplacé par le script Python
   `maximize_volume.py` qui offre les mêmes fonctionnalités et plus.
+- Création de `docs/charte-graphique.md` : charte graphique lumineuse et moderne inspirée
+  du home studio (palette blanc cassé / orange corail / violet, typographie sans-serif,
+  éléments graphiques vu-mètre, fader, onde sonore, LED), destinée à guider la génération
+  de fichiers HTML du projet.
 
 </details>
 
