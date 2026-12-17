@@ -10,6 +10,7 @@ du détail complet des modifications.
 - Suppression du fichier `mastering.sh` obsolète, remplacé par `maximize_volume.py`.
 - Création de la charte graphique du projet (palette, typo, éléments home studio) pour les futurs fichiers HTML.
 - Renommage du script `maximize_volume.py` en `masterize.py` (point d'entrée CLI `masterize`).
+- Rendu `masterize.py` exécutable (shebang) pour un appel direct via le PATH.
 
 <details>
 <summary>Détail des modifications</summary>
@@ -23,6 +24,8 @@ du détail complet des modifications.
 - Renommage de `maximize_volume.py` en `masterize.py` via `git mv`, mise à jour du
   point d'entrée CLI dans `pyproject.toml` (`masterize = "masterize:cli"`) et des
   exemples d'usage dans la docstring.
+- Bit exécutable ajouté sur `masterize.py` (shebang `#!/usr/bin/env python3`) pour
+  permettre un appel direct via un lien symbolique dans le PATH (`~/.local/bin/masterize`).
 
 </details>
 
