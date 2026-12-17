@@ -5,7 +5,7 @@ Chaque entrée est datée du jour des modifications et regroupe la liste non dé
 des changements (quelques points d'une vingtaine de mots maximum), suivie, en repli,
 du détail complet des modifications.
 
-## 2026-12-17
+## 2026-12-17 — version publiée `20261217T1312`
 
 - Mise en place de la structure du projet et de la documentation initiale (AGENTS.md, CHANGELOG.md).
 - Création du script `maximize_volume.py` de maximisation du volume d'un fichier WAV via sox.
